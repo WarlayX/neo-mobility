@@ -1,0 +1,120 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: var(--main-font);
+}
+:root{
+  --main-font: "DM Sans", sans-serif;
+  --primary-color: #444343;
+  --secondary-color: #07e7f3;
+  --secondary-color-opacity: #ffffff80;
+  --second-background: #afb4af;
+}
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  z-index: 100;
+  background: var(--secondary-color-opacity);
+}
+.navbar{
+  height: 60px;
+  margin: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+} 
+.navbar img{
+  height: 60px;
+  width: 90px;
+}
+.nav-menu ul{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  gap: 50px; 
+}
+.nav-products{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-products span, .nav-menu a{
+  text-decoration: none;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+.nav-button{
+ display: none;
+}
+.nav-btn{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--main-font);
+  padding: 15px 15px;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+}
+.sides-open-close{
+  position: relative;
+  display: none;
+  transition: transform 0.5s ease;
+}
+.side-open{
+  position: absolute;
+  cursor: pointer;
+  color: var(--primary-color);
+  transition: all 0.5s ease;
+}
+.side-close{
+  opacity: 0;
+  pointer-events: none;
+}
+@media (max-width: 910px){
+  .nav-button-II{
+    display: none;
+  }
+  .nav-menu{
+    background: #ffffff;
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    right: -100%;
+    top: 60px;
+    z-index: 100;
+    transition: all 0.4s ease;
+  }
+  nav.active .navbar .nav-menu{
+    right: 0;
+  }
+  .nav-menu ul{
+    flex-direction: column;
+    padding-top: 20px;
+  } 
+  .nav-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  .sides-open-close{
+    display: flex;
+  }
+  .sides-open-close.active .side-open{
+    opacity: 0;
+    pointer-events: none;
+  }
+  .sides-open-close.active .side-close{
+    opacity: 1;
+    pointer-events: auto;
+  }
+}

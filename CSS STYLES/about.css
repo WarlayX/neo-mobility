@@ -1,0 +1,94 @@
+@import url('nav.css');
+
+.about-neo{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 150px;
+  opacity: 0;
+  animation: fadeUp 0.5s ease-out forwards;
+}
+@keyframes fadeUp{
+  from{
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.about-neo h1{
+  font-size: 70px;
+  color: var(--primary-color);
+}
+.about-neo h1 span{
+  color: var(--secondary-color);
+}
+.about-neo  p{
+  margin-top: 20px;
+  text-align: center;
+  line-height: 1.2;
+  color: var(--primary-color);
+}
+.about-button{
+  margin-top: 20px;
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.button-expert{
+  font-family: var(--main-font);
+  color: #ffffff;
+  background-color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 12px 17px;
+  cursor: pointer;
+}
+.button-expert:hover{
+  background-color: #ffffff;
+  color: var(--primary-color);
+}
+
+.button-expert img{
+  height: 15px;
+  width: 12px;
+}
+.button-vehicles{
+  font-family: var(--main-font);
+  padding: 12px 17px;
+  background-color: #ffffff;
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+  cursor: pointer;
+}
+.button-vehicles:hover{
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+@media (max-width: 690px){
+  .about-neo p br{
+    display: none;
+  }
+}
+@media (min-width:350px) and (max-width: 600px){
+  .about-neo h1{
+    font-size: 50px;
+    text-align: center;
+  }
+  .about-neo p{
+    font-size: 14px;
+    padding: 0 10px;
+  }
+  .about-button{
+    flex-direction: column;
+    gap: 30px;
+  }
+}
