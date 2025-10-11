@@ -2,9 +2,10 @@
 
 .about-images-services{
   margin-top: 50px;
-  margin-bottom: 500px;
   display: flex;
-  justify-content: space-evenly;
+  flex-direction: column;
+  justify-content: center;
+
   align-items: center;
   overflow: hidden;
 }
@@ -14,12 +15,13 @@
   align-items: center;
 }
 .about-images img{
+  margin-top: -100px;
   width: 700px;
   height: 430px;
 }
 .about-services{
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: flex-start;
   gap: 25px;
 }

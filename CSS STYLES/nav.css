@@ -10,7 +10,7 @@ body{
   --primary-color: #444343;
   --secondary-color: #07e7f3;
   --secondary-color-opacity: #ffffff80;
-  --second-background: #afb4af;
+  --second-background: #d2d7d2;
 }
 nav{
   position: fixed;
@@ -19,7 +19,7 @@ nav{
   width: 100%;
   height: 60px;
   z-index: 100;
-  background: var(--secondary-color-opacity);
+  background: #ffffff;
 }
 .navbar{
   height: 60px;
