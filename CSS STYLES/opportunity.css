@@ -14,6 +14,7 @@
   border-radius: 30px;
   background: linear-gradient(to bottom,#000000 50%,#07e7f3 100%,#ffffff 100%);
   color: #fff;
+  overflow: hidden;
 }
 .neo-earn h2{
  font-size: 3.5rem;
@@ -30,7 +31,7 @@
 
 @media (min-width:350px) and (max-width: 600px){
   .neo-earn{
-    width: 75%;
+    width: 70%;
   }
   .neo-earn br{
     display: none;
