@@ -1,0 +1,44 @@
+@import url('nav.css');
+
+.neo-earn{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 50px;
+  width: 80%;
+  height: 400px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 30px;
+  background: linear-gradient(to bottom,#000000 50%,#07e7f3 100%,#ffffff 100%);
+  color: #fff;
+}
+.neo-earn h2{
+ font-size: 3.5rem;
+}
+.upgrade{
+  background-color: #fff;
+  color: #000000;
+  border: none;
+}
+.ups{
+  background-color: transparent;
+  border: 1px solid #fff;
+}
+
+@media (min-width:350px) and (max-width: 600px){
+  .neo-earn{
+    width: 75%;
+  }
+  .neo-earn br{
+    display: none;
+  }
+  .neo-earn h2{
+    font-size: 2.5rem;
+  }
+  .neo-earn p{
+    font-size: 0.9rem;
+  }
+}
